@@ -1,0 +1,49 @@
+Starter main | success | 18d05f97f42133ab2bf4972578a4adf3809845ce
+https://github.com/B232270091/lab-16/actions/runs/49993864904
+[INFO] You have 0 Checkstyle violations.
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 s -- in mn.edu.must.sqat.TicketPricingTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+[INFO] All coverage checks have been met.
+[INFO] BUILD SUCCESS
+
+PR #1 specification tests | failure | 7556c16f611d9638a3cafc7208d6c986e12c49a8
+https://github.com/B232270091/lab-16/actions/runs/50001442638
+[ERROR] Tests run: 43, Failures: 7, Errors: 0, Skipped: 0, Time elapsed: 0.325 s <<< FAILURE! -- in mn.edu.must.sqat.TicketPricingTest
+org.opentest4j.AssertionFailedError: T29 ==> expected: <10200> but was: <8925>
+org.opentest4j.AssertionFailedError: T05 age=6 ==> expected: <5000> but was: <0>
+org.opentest4j.AssertionFailedError: T13 age=65 ==> expected: <4000> but was: <10000>
+[ERROR]   TicketPricingTest.basePriceAtBoundary:93 T13 age=65 ==> expected: <4000> but was: <10000>
+[ERROR]   TicketPricingTest.basePriceAtBoundary:93 T05 age=6 ==> expected: <5000> but was: <0>
+[ERROR]   TicketPricingTest.finalPriceAtBoundary:122 T29 ==> expected: <10200> but was: <8925>
+[ERROR] Tests run: 43, Failures: 7, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE
+
+PR #1 pricing fixes | success | fa8a31d6cf3cfd0a9ea7598717ed46e1c5ede340
+https://github.com/B232270091/lab-16/actions/runs/50009890195
+[INFO] You have 0 Checkstyle violations.
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.252 s -- in mn.edu.must.sqat.TicketPricingTest
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0
+[INFO] All coverage checks have been met.
+[INFO] BUILD SUCCESS
+
+Main after PR #1 | success | bc3820debb3985bea47fa59d089e762adee1f72f
+https://github.com/B232270091/lab-16/actions/runs/50014235448
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.208 s -- in mn.edu.must.sqat.TicketPricingTest
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0
+[INFO] All coverage checks have been met.
+[INFO] BUILD SUCCESS
+
+PR #2 mutation evidence | success | 2fd0fe05d7a85d9765e2085353747e25c490c1be
+https://github.com/B232270091/lab-16/actions/runs/50014403170
+[INFO] You have 0 Checkstyle violations.
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.340 s -- in mn.edu.must.sqat.TicketPricingTest
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0
+[INFO] All coverage checks have been met.
+[INFO] BUILD SUCCESS
+
+Main after PR #2 | success | 4a9a4d9a45c93e34f62156bc588f26fcb70f5a90
+https://github.com/B232270091/lab-16/actions/runs/50014569061
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.238 s -- in mn.edu.must.sqat.TicketPricingTest
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0
+[INFO] All coverage checks have been met.
+[INFO] BUILD SUCCESS
